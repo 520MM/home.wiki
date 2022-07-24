@@ -1,7 +1,6 @@
 # 精品超清视频付费分享选片文件
 ## 未满18周岁的朋友请自觉离开！
 ## 【蓝奏云选片】：https://wwz.lanzouy.com/ihi8A08bndfg
-## 【百度云选片】：https://pan.baidu.com/s/1bAjfMx4KhSJuQUSjcKC9gg?pwd=n4u2
 ## 【操作步骤】：第一步：解压；第二步：修改后缀名为rar再次解压。两次密码均为：520MM
 ## 【注意事项】：请勿在线解压、浏览选片文件！
 ## 【正片分享】：百度网盘
